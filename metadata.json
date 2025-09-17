@@ -1,0 +1,5 @@
+{
+  "name": "QUẢN LÝ GIÁO VIÊN TRƯỜNG THCS VỌNG ĐÔNG",
+  "description": "Một ứng dụng web để quản lý thông tin giáo viên tại Trường THCS Vọng Đông, bao gồm hồ sơ cá nhân, thành tích và quản lý tài khoản người dùng.",
+  "requestFramePermissions": []
+}
